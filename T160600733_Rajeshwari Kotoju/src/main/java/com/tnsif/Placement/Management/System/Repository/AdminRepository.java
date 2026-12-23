@@ -1,0 +1,12 @@
+
+package com.tnsif.Placement.Management.System.Repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.tnsif.Placement.Management.System.entity.Admin;
+
+@Repository
+public interface AdminRepository extends JpaRepository<Admin, Long> {
+
+}
